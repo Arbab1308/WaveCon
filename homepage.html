@@ -90,26 +90,28 @@
     <noscript
       ><link rel="stylesheet" href="https://use.typekit.net/epc8wfk.css"
     /></noscript>
-    <!-- Local CSS -->
+    <!-- Base/Global CSS -->
     <link
       rel="stylesheet"
-      href="assets/css/template_generic.min.css"
+      href="assets/css/base/template_generic.min.css"
     />
     <link
       rel="stylesheet"
-      href="assets/css/template_lang-switch.min.css"
+      href="assets/css/base/template_lang-switch.min.css"
+    />
+    <!-- Layout CSS -->
+    <link
+      rel="stylesheet"
+      href="assets/css/layout/template_header-25.css"
     />
     <link
       rel="stylesheet"
-      href="assets/css/template_header-25.css"
+      href="assets/css/layout/template_site-navigation-new.min.css"
     />
+    <!-- Components CSS -->
     <link
       rel="stylesheet"
-      href="assets/css/module_language-switcher.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="assets/css/template_site-navigation-new.min.css"
+      href="assets/css/components/module_language-switcher.min.css"
     />
     <!-- Lity CSS (external CDN) -->
     <link
@@ -127,110 +129,102 @@
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_play-icon.min.css"
+      href="assets/css/components/template_play-icon.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_play-icon.min.css"
+        href="assets/css/components/template_play-icon.min.css"
     /></noscript>
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_tag-label.min.css"
+      href="assets/css/components/template_tag-label.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_tag-label.min.css"
+        href="assets/css/components/template_tag-label.min.css"
     /></noscript>
     <link
       rel="stylesheet"
-      href="assets/css/template_company-logos.min.css"
+      href="assets/css/components/template_company-logos.min.css"
     />
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_product-cards.min.css"
+      href="assets/css/components/template_product-cards.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_product-cards.min.css"
+        href="assets/css/components/template_product-cards.min.css"
     /></noscript>
     <link
       rel="stylesheet"
-      href="assets/css/module_W_-_Site_footer.css"
-    />
-    <link
-      rel="stylesheet"
-      href="assets/css/template_cta-banner.min.css"
+      href="assets/css/layout/module_W_-_Site_footer.css"
     />
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/owl.carousel.min.css"
+      href="assets/css/vendor/owl.carousel.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/owl.carousel.min.css"
+        href="assets/css/vendor/owl.carousel.min.css"
     /></noscript>
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_certificates.min.css"
+      href="assets/css/components/template_certificates.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_certificates.min.css"
+        href="assets/css/components/template_certificates.min.css"
     /></noscript>
     <link
       rel="stylesheet"
-      href="assets/css/module_W_-_Case_study.min.css"
+      href="assets/css/components/module_W_-_Case_study.min.css"
     />
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_case-study.min.css"
+      href="assets/css/components/template_case-study.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_case-study.min.css"
+        href="assets/css/components/template_case-study.min.css"
     /></noscript>
     <link
       class="hs-async-css"
       rel="preload"
-      href="assets/css/template_blog-cards.min.css"
+      href="assets/css/components/template_blog-cards.min.css"
       as="style"
       onload="this.onload=null;this.rel='stylesheet'"
     />
     <noscript
       ><link
         rel="stylesheet"
-        href="assets/css/template_blog-cards.min.css"
+        href="assets/css/components/template_blog-cards.min.css"
     /></noscript>
     <link
       rel="stylesheet"
-      href="assets/css/module_W_-_Site_footer.css"
-    />
-    <link
-      rel="stylesheet"
-      href="assets/css/template_site-footer.min.css"
+      href="assets/css/layout/template_site-footer.min.css"
     />
 
     <!--  Added by GoogleTagManager integration -->
@@ -407,9 +401,9 @@
       <script src="assets/js/jquery-3.7.1.js"></script>
       <!-- Zeynep JS (local) -->
       <script src="assets/js/zeynep.min.js"></script>
-      <!-- Zeynep CSS (local) -->
+      <!-- Zeynep CSS (local - vendor) -->
       <link
-        href="assets/css/zeynep.min.css"
+        href="assets/css/vendor/zeynep.min.css"
         rel="stylesheet"
       />
       <meta
